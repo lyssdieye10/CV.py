@@ -6,7 +6,7 @@ st.success("Licence en geographie à l'Université Cheikh Anta Diop de Dakar")
 st.success("Master en Geographie, option geomorphologie")
 st.success("Brevet Technicienne Superieur en Geomatique")
 with st.sidebar:
-    st.sidebar.image("saly.jpeg",width=150)
+    st.sidebar.image("lyss.jpg",width=170)
     st.header("Information Personnelle")
     st.write("Prénom: Salimata")
     st.write("Nom: Dieye")
